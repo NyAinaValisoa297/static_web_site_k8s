@@ -15,8 +15,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: chackout code
-        uses: action/chackout@v3
+      - name: checkout code
+        uses: action/checkout@v3
 
       - name: setup docker buildx
         uses: docker/setup-buildx-action@v2
